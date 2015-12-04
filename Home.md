@@ -3,7 +3,7 @@
 
 # To Do
 * Use Case 2: Test Company registration workflow
-* Use Case 2: Implement REST call for company name and address in Facility registration (Given facility name, address, and company affiliation) - Need to parse out the returned JSON/XML string into Facility object.
+* Use Case 2: Implement REST call for company name and address in Company registration (Given facility name, address, and company affiliation) - Need to parse out the returned JSON/XML string into Facility object.
 
 
 # Nice to Have (if we get to it)
